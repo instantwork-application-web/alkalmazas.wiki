@@ -2,6 +2,7 @@
 
 https://github.com/instantwork-application-web/alkalmazas.git -> *\srv\javaapplicationserver\webapps
 
-### rss
+### project rss
 
 ### commit rss
+https://github.com/instantwork-application-web/alkalmazas/commits/master.atom
